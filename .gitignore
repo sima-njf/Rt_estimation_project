@@ -1,0 +1,8 @@
+# outputs of a rerun
+output/
+output_250d/
+logs/
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
